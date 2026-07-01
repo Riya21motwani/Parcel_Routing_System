@@ -1,0 +1,686 @@
+2026-06-25 10:52:29 INFO [parcel_routing] Routing manual parcel b9fd67f5-565a-4d42-9e2b-eef6ec2f77aa: weight=1.0 value=90000.0 country=India
+2026-06-25 10:52:29 WARNING [parcel_monitor] Routing anomaly detected: Mail receives 100.00% of batch
+2026-06-25 11:38:12 INFO [parcel_routing] Parcel routing backend listening on port 8000
+2026-06-25 11:46:07 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-25 11:46:08 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-25 11:46:08 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-25 12:13:23 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-25 12:13:23 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-25 12:13:23 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-25 12:16:37 INFO [parcel_routing] Parcel routing backend listening on port 8000
+2026-06-25 12:16:49 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-25 12:16:49 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-25 12:17:04 INFO [parcel_routing] Routing manual parcel bab40104-640d-4697-a70c-7b304dab6d44: weight=1000 value=1777 country=undefined
+2026-06-25 12:17:04 WARN [parcel_routing] Routing anomaly detected: Heavy receives %.2f% of batch
+2026-06-25 12:17:22 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-25 12:20:05 INFO [parcel_routing] Routing manual parcel fd5102f2-e2f6-4e16-877f-b2366af1c159: weight=1000 value=12 country=india
+2026-06-25 12:20:05 WARN [parcel_routing] Routing anomaly detected: Heavy receives %.2f% of batch
+2026-06-25 12:20:16 INFO [parcel_routing] Routing manual parcel ddc50f2d-233b-4dfc-8c15-1eb84961c271: weight=1000 value=12 country=india
+2026-06-25 12:20:16 WARN [parcel_routing] Routing anomaly detected: Heavy receives %.2f% of batch
+2026-06-25 12:27:06 INFO [parcel_routing] Routing manual parcel 2d96b829-264f-4b09-9e3f-8bdad5b2510a: weight=12 value=12 country=india
+2026-06-25 12:27:06 WARN [parcel_routing] Routing anomaly detected: Heavy receives %.2f% of batch
+2026-06-25 12:31:03 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-25 12:31:03 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-25 12:32:55 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-25 12:32:55 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-25 12:36:22 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-25 12:36:23 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-25 12:38:09 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-25 12:38:10 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-25 12:39:01 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-25 12:39:01 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-25 12:39:29 WARN [parcel_routing] Overweight fallback: parcel=3564a71c-bb18-4783-8747-8ded52bbb9dd weight=18999 routed_to=Heavy
+2026-06-25 12:39:56 INFO [parcel_routing] Routing manual parcel 9e10ff11-d57a-4177-afd3-c492e19d8c40: weight=12 value=12 country=india
+2026-06-25 12:39:56 WARN [parcel_routing] Routing anomaly detected: Heavy receives %.2f% of batch
+2026-06-25 12:40:02 INFO [parcel_routing] Routing manual parcel 6b9c3f72-dfe4-4036-8c81-54443d4e80ec: weight=12 value=120000 country=india
+2026-06-25 12:40:02 WARN [parcel_routing] Routing anomaly detected: Heavy receives %.2f% of batch
+2026-06-26 08:39:45 INFO [parcel_routing] Parcel routing backend listening on port 8000
+2026-06-26 08:41:24 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-26 08:41:25 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-26 08:41:47 INFO [parcel_routing] Routing manual parcel 0f92337e-3e64-43ea-b4f3-3707bd2163d2: weight=123 value=10001 country=india
+2026-06-26 08:41:47 WARN [parcel_routing] Routing anomaly detected: Heavy receives %.2f% of batch
+2026-06-26 08:51:23 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-26 09:00:28 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-26 09:12:02 INFO [parcel_routing] Parcel routing backend listening on port 8000
+2026-06-26 09:14:51 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-26 09:16:14 INFO [parcel_routing] Routing manual parcel ba27e104-bed0-4267-ab59-6e21b0b3c32c: weight=1000 value=12 country=india
+2026-06-26 09:16:14 WARN [parcel_routing] Routing anomaly detected: Heavy receives 100.00% of batch
+2026-06-26 09:16:24 INFO [parcel_routing] Routing manual parcel 7e0598a5-bb0f-484d-a82b-8b4b14fcfba1: weight=1000 value=1200 country=india
+2026-06-26 09:16:24 WARN [parcel_routing] Routing anomaly detected: Heavy receives 100.00% of batch
+2026-06-26 09:17:05 INFO [parcel_routing] Routing manual parcel 9876f7c4-937a-46ac-8eea-8e617df3afbc: weight=1000 value=1200 country=germany
+2026-06-26 09:17:05 WARN [parcel_routing] Routing anomaly detected: Heavy receives 100.00% of batch
+2026-06-26 09:17:21 INFO [parcel_routing] Routing manual parcel 9294249f-7bd4-40a1-af15-ec79acfc779f: weight=1000 value=12 country=germany
+2026-06-26 09:17:21 WARN [parcel_routing] Routing anomaly detected: Heavy receives 100.00% of batch
+2026-06-26 09:17:29 INFO [parcel_routing] Routing manual parcel 0865c445-853e-45c5-9581-3440a82bec9c: weight=1 value=12 country=germany
+2026-06-26 09:17:29 WARN [parcel_routing] Routing anomaly detected: Mail receives 100.00% of batch
+2026-06-26 09:27:11 INFO [parcel_routing] Routing manual parcel 70e62ecc-55f7-47d4-b946-b6b77b814301: weight=1 value=12 country=germany
+2026-06-26 09:27:11 WARN [parcel_routing] Routing anomaly detected: Mail receives 100.00% of batch
+2026-06-26 09:27:18 INFO [parcel_routing] Routing manual parcel a40a6163-456d-4e6b-9d02-de067d520dff: weight=1000 value=12 country=germany
+2026-06-26 09:27:18 WARN [parcel_routing] Routing anomaly detected: Heavy receives 100.00% of batch
+2026-06-26 09:46:57 WARN [parcel_routing] Overweight fallback: parcel=9b3fbac1-3e3f-4a74-8010-b1143d86a22f weight=18999 routed_to=Heavy
+2026-06-26 09:53:35 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-26 09:58:30 INFO [WeightRule] WeightRule applied: 1kg → Mail
+2026-06-26 09:58:30 INFO [WeightRule] WeightRule applied: 10kg → Regular
+2026-06-26 09:58:30 WARN [WeightRule] Overweight fallback triggered: id=test-overweight weight=20000kg → routed to Heavy (last configured bucket)
+2026-06-26 09:58:40 INFO [InsuranceRule] InsuranceRule applied: €1000.01 > €1000 → Insurance required
+2026-06-26 09:58:40 INFO [InsuranceRule] InsuranceRule applied: €1000 <= €1000 → No insurance
+2026-06-26 09:58:44 INFO [RoutingService] Parcel received: id=deb14c2c-f4ac-404e-9c26-5be0ed9afba6 weight=1kg value=€900 country=India
+2026-06-26 09:58:44 INFO [InsuranceRule] InsuranceRule applied: €900 <= €1000 → No insurance
+2026-06-26 09:58:44 INFO [WeightRule] WeightRule applied: 1kg → Mail
+2026-06-26 09:58:44 INFO [Monitor] Batch size=1 below minimum=5 — skipping anomaly check
+2026-06-26 09:58:44 INFO [ParcelRoute] Parcel deb14c2c-f4ac-404e-9c26-5be0ed9afba6 routed to: Mail | insurance=false | decisionId=deb14c2c-f4ac-404e-9c26-5be0ed9afba6
+2026-06-26 09:58:46 INFO [Monitor] Batch size=1 below minimum=5 — skipping anomaly check
+2026-06-26 10:01:25 INFO [UploadRoute] XML upload received: filename=Container.xml size=7122 bytes parcels=unknown
+2026-06-26 10:01:25 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 10:01:25 INFO [WeightRule] WeightRule applied: 0.02kg → Mail
+2026-06-26 10:01:25 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 10:01:25 INFO [WeightRule] WeightRule applied: 2kg → Regular
+2026-06-26 10:01:25 INFO [InsuranceRule] InsuranceRule applied: €2000 > €1000 → Insurance required
+2026-06-26 10:01:25 INFO [WeightRule] WeightRule applied: 100kg → Heavy
+2026-06-26 10:01:25 INFO [InsuranceRule] InsuranceRule applied: €500 <= €1000 → No insurance
+2026-06-26 10:01:25 INFO [WeightRule] WeightRule applied: 11kg → Heavy
+2026-06-26 10:01:25 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 10:01:25 INFO [WeightRule] WeightRule applied: 3kg → Regular
+2026-06-26 10:01:25 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-26 10:01:25 INFO [WeightRule] WeightRule applied: 10kg → Regular
+2026-06-26 10:01:25 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-26 10:01:25 INFO [WeightRule] WeightRule applied: 10kg → Regular
+2026-06-26 10:01:25 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 10:01:25 INFO [WeightRule] WeightRule applied: 0.7kg → Mail
+2026-06-26 10:01:25 INFO [InsuranceRule] InsuranceRule applied: €1100 > €1000 → Insurance required
+2026-06-26 10:01:25 INFO [WeightRule] WeightRule applied: 0.9kg → Mail
+2026-06-26 10:01:25 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 10:01:25 INFO [WeightRule] WeightRule applied: 4.5kg → Regular
+2026-06-26 10:01:25 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-26 10:01:25 INFO [WeightRule] WeightRule applied: 120kg → Heavy
+2026-06-26 10:01:25 INFO [InsuranceRule] InsuranceRule applied: €2000 > €1000 → Insurance required
+2026-06-26 10:01:25 INFO [WeightRule] WeightRule applied: 130kg → Heavy
+2026-06-26 10:01:25 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 10:01:25 INFO [WeightRule] WeightRule applied: 0.3kg → Mail
+2026-06-26 10:01:25 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 10:01:25 INFO [WeightRule] WeightRule applied: 1kg → Mail
+2026-06-26 10:01:25 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-06-26 10:01:25 INFO [WeightRule] WeightRule applied: 15kg → Heavy
+2026-06-26 10:01:25 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-06-26 10:01:25 INFO [WeightRule] WeightRule applied: 15kg → Heavy
+2026-06-26 10:01:25 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 10:01:25 INFO [WeightRule] WeightRule applied: 0.4kg → Mail
+2026-06-26 10:01:25 INFO [UploadRoute] XML upload received: filename=Container.xml size=7122 bytes parcels=17
+2026-06-26 10:01:25 INFO [UploadRoute] Batch routing complete: 17 parcels | Mail=6 Regular=5 Heavy=6
+2026-06-26 10:16:11 INFO [RoutingService] Parcel received: id=31e03449-409c-4e64-919f-4f0a60feffb3 weight=1kg value=€900 country=India
+2026-06-26 10:16:11 INFO [InsuranceRule] InsuranceRule applied: €900 <= €1000 → No insurance
+2026-06-26 10:16:11 INFO [WeightRule] WeightRule applied: 1kg → Mail
+2026-06-26 10:16:11 INFO [Monitor] Batch size=1 below minimum=5 — skipping anomaly check
+2026-06-26 10:16:11 INFO [ParcelRoute] Parcel 31e03449-409c-4e64-919f-4f0a60feffb3 routed to: Mail | insurance=false | decisionId=31e03449-409c-4e64-919f-4f0a60feffb3
+2026-06-26 10:36:45 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-26 10:36:54 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-26 10:39:41 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-26 10:41:47 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-26 11:02:34 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-26 11:05:04 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-26 11:10:52 INFO [parcel_routing] Fetching default container XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-26 11:15:43 INFO [Server] Server started on port 8000
+2026-06-26 11:16:33 INFO [ContainerRoute] Container route: fetching default XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-26 11:16:33 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:16:33 INFO [WeightRule] WeightRule applied: 0.02kg → Mail
+2026-06-26 11:16:33 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:16:33 INFO [WeightRule] WeightRule applied: 2kg → Regular
+2026-06-26 11:16:33 INFO [InsuranceRule] InsuranceRule applied: €2000 > €1000 → Insurance required
+2026-06-26 11:16:33 INFO [WeightRule] WeightRule applied: 100kg → Heavy
+2026-06-26 11:16:33 INFO [InsuranceRule] InsuranceRule applied: €500 <= €1000 → No insurance
+2026-06-26 11:16:33 INFO [WeightRule] WeightRule applied: 11kg → Heavy
+2026-06-26 11:16:33 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:16:33 INFO [WeightRule] WeightRule applied: 3kg → Regular
+2026-06-26 11:16:33 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-26 11:16:33 INFO [WeightRule] WeightRule applied: 10kg → Regular
+2026-06-26 11:16:33 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-26 11:16:33 INFO [WeightRule] WeightRule applied: 10kg → Regular
+2026-06-26 11:16:33 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:16:33 INFO [WeightRule] WeightRule applied: 0.7kg → Mail
+2026-06-26 11:16:33 INFO [InsuranceRule] InsuranceRule applied: €1100 > €1000 → Insurance required
+2026-06-26 11:16:33 INFO [WeightRule] WeightRule applied: 0.9kg → Mail
+2026-06-26 11:16:33 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:16:33 INFO [WeightRule] WeightRule applied: 4.5kg → Regular
+2026-06-26 11:16:33 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-26 11:16:33 INFO [WeightRule] WeightRule applied: 120kg → Heavy
+2026-06-26 11:16:33 INFO [InsuranceRule] InsuranceRule applied: €2000 > €1000 → Insurance required
+2026-06-26 11:16:33 INFO [WeightRule] WeightRule applied: 130kg → Heavy
+2026-06-26 11:16:33 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:16:33 INFO [WeightRule] WeightRule applied: 0.3kg → Mail
+2026-06-26 11:16:33 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:16:33 INFO [WeightRule] WeightRule applied: 1kg → Mail
+2026-06-26 11:16:33 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-06-26 11:16:33 INFO [WeightRule] WeightRule applied: 15kg → Heavy
+2026-06-26 11:16:33 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-06-26 11:16:33 INFO [WeightRule] WeightRule applied: 15kg → Heavy
+2026-06-26 11:16:33 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:16:33 INFO [WeightRule] WeightRule applied: 0.4kg → Mail
+2026-06-26 11:21:04 INFO [ContainerRoute] Container route: fetching default XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-26 11:21:04 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:21:04 INFO [WeightRule] WeightRule applied: 0.02kg → Mail
+2026-06-26 11:21:04 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:21:04 INFO [WeightRule] WeightRule applied: 2kg → Regular
+2026-06-26 11:21:04 INFO [InsuranceRule] InsuranceRule applied: €2000 > €1000 → Insurance required
+2026-06-26 11:21:04 INFO [WeightRule] WeightRule applied: 100kg → Heavy
+2026-06-26 11:21:04 INFO [InsuranceRule] InsuranceRule applied: €500 <= €1000 → No insurance
+2026-06-26 11:21:04 INFO [WeightRule] WeightRule applied: 11kg → Heavy
+2026-06-26 11:21:04 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:21:04 INFO [WeightRule] WeightRule applied: 3kg → Regular
+2026-06-26 11:21:04 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-26 11:21:04 INFO [WeightRule] WeightRule applied: 10kg → Regular
+2026-06-26 11:21:04 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-26 11:21:04 INFO [WeightRule] WeightRule applied: 10kg → Regular
+2026-06-26 11:21:04 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:21:04 INFO [WeightRule] WeightRule applied: 0.7kg → Mail
+2026-06-26 11:21:04 INFO [InsuranceRule] InsuranceRule applied: €1100 > €1000 → Insurance required
+2026-06-26 11:21:04 INFO [WeightRule] WeightRule applied: 0.9kg → Mail
+2026-06-26 11:21:04 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:21:04 INFO [WeightRule] WeightRule applied: 4.5kg → Regular
+2026-06-26 11:21:04 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-26 11:21:04 INFO [WeightRule] WeightRule applied: 120kg → Heavy
+2026-06-26 11:21:04 INFO [InsuranceRule] InsuranceRule applied: €2000 > €1000 → Insurance required
+2026-06-26 11:21:04 INFO [WeightRule] WeightRule applied: 130kg → Heavy
+2026-06-26 11:21:04 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:21:04 INFO [WeightRule] WeightRule applied: 0.3kg → Mail
+2026-06-26 11:21:04 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:21:04 INFO [WeightRule] WeightRule applied: 1kg → Mail
+2026-06-26 11:21:04 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-06-26 11:21:04 INFO [WeightRule] WeightRule applied: 15kg → Heavy
+2026-06-26 11:21:04 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-06-26 11:21:04 INFO [WeightRule] WeightRule applied: 15kg → Heavy
+2026-06-26 11:21:04 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:21:04 INFO [WeightRule] WeightRule applied: 0.4kg → Mail
+2026-06-26 11:21:36 INFO [Server] Server started on port 8000
+2026-06-26 11:22:14 INFO [ContainerRoute] Container route: fetching default XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-26 11:22:14 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:22:14 INFO [WeightRule] WeightRule applied: 0.02kg → Mail
+2026-06-26 11:22:14 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:22:14 INFO [WeightRule] WeightRule applied: 2kg → Regular
+2026-06-26 11:22:14 INFO [InsuranceRule] InsuranceRule applied: €2000 > €1000 → Insurance required
+2026-06-26 11:22:14 INFO [WeightRule] WeightRule applied: 100kg → Heavy
+2026-06-26 11:22:14 INFO [InsuranceRule] InsuranceRule applied: €500 <= €1000 → No insurance
+2026-06-26 11:22:14 INFO [WeightRule] WeightRule applied: 11kg → Heavy
+2026-06-26 11:22:14 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:22:14 INFO [WeightRule] WeightRule applied: 3kg → Regular
+2026-06-26 11:22:14 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-26 11:22:14 INFO [WeightRule] WeightRule applied: 10kg → Regular
+2026-06-26 11:22:14 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-26 11:22:14 INFO [WeightRule] WeightRule applied: 10kg → Regular
+2026-06-26 11:22:14 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:22:14 INFO [WeightRule] WeightRule applied: 0.7kg → Mail
+2026-06-26 11:22:14 INFO [InsuranceRule] InsuranceRule applied: €1100 > €1000 → Insurance required
+2026-06-26 11:22:14 INFO [WeightRule] WeightRule applied: 0.9kg → Mail
+2026-06-26 11:22:14 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:22:14 INFO [WeightRule] WeightRule applied: 4.5kg → Regular
+2026-06-26 11:22:14 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-26 11:22:14 INFO [WeightRule] WeightRule applied: 120kg → Heavy
+2026-06-26 11:22:14 INFO [InsuranceRule] InsuranceRule applied: €2000 > €1000 → Insurance required
+2026-06-26 11:22:14 INFO [WeightRule] WeightRule applied: 130kg → Heavy
+2026-06-26 11:22:14 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:22:14 INFO [WeightRule] WeightRule applied: 0.3kg → Mail
+2026-06-26 11:22:14 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:22:14 INFO [WeightRule] WeightRule applied: 1kg → Mail
+2026-06-26 11:22:14 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-06-26 11:22:14 INFO [WeightRule] WeightRule applied: 15kg → Heavy
+2026-06-26 11:22:14 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-06-26 11:22:14 INFO [WeightRule] WeightRule applied: 15kg → Heavy
+2026-06-26 11:22:14 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:22:14 INFO [WeightRule] WeightRule applied: 0.4kg → Mail
+2026-06-26 11:25:06 INFO [RoutingService] Parcel received: id=67137b12-f859-4b28-82e9-92d4dbc5accb weight=122kg value=€1223 country=india
+2026-06-26 11:25:06 INFO [InsuranceRule] InsuranceRule applied: €1223 > €1000 → Insurance required
+2026-06-26 11:25:06 INFO [WeightRule] WeightRule applied: 122kg → Heavy
+2026-06-26 11:25:06 INFO [Monitor] Batch size=1 below minimum=5 — skipping anomaly check
+2026-06-26 11:25:06 INFO [ParcelRoute] Parcel 67137b12-f859-4b28-82e9-92d4dbc5accb routed to: Heavy | insurance=true | decisionId=67137b12-f859-4b28-82e9-92d4dbc5accb
+2026-06-26 11:25:11 INFO [RoutingService] Parcel received: id=1b4c42e0-013a-45fe-ac7d-75513c7cd665 weight=122kg value=€1223 country=india
+2026-06-26 11:25:11 INFO [InsuranceRule] InsuranceRule applied: €1223 > €1000 → Insurance required
+2026-06-26 11:25:11 INFO [WeightRule] WeightRule applied: 122kg → Heavy
+2026-06-26 11:25:11 INFO [Monitor] Batch size=1 below minimum=5 — skipping anomaly check
+2026-06-26 11:25:11 INFO [ParcelRoute] Parcel 1b4c42e0-013a-45fe-ac7d-75513c7cd665 routed to: Heavy | insurance=true | decisionId=1b4c42e0-013a-45fe-ac7d-75513c7cd665
+2026-06-26 11:25:58 INFO [RoutingService] Parcel received: id=5a0befc4-3e39-4a40-a3d0-29dc0f8be0f7 weight=122kg value=€1223 country=india
+2026-06-26 11:25:58 INFO [InsuranceRule] InsuranceRule applied: €1223 > €1000 → Insurance required
+2026-06-26 11:25:58 INFO [WeightRule] WeightRule applied: 122kg → Heavy
+2026-06-26 11:25:58 INFO [Monitor] Batch size=1 below minimum=5 — skipping anomaly check
+2026-06-26 11:25:58 INFO [ParcelRoute] Parcel 5a0befc4-3e39-4a40-a3d0-29dc0f8be0f7 routed to: Heavy | insurance=true | decisionId=5a0befc4-3e39-4a40-a3d0-29dc0f8be0f7
+2026-06-26 11:27:06 INFO [Server] Server started on port 8000
+2026-06-26 11:27:14 INFO [ContainerRoute] Container route: fetching default XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-26 11:27:14 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:27:14 INFO [WeightRule] WeightRule applied: 0.02kg → Mail
+2026-06-26 11:27:14 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:27:14 INFO [WeightRule] WeightRule applied: 2kg → Regular
+2026-06-26 11:27:14 INFO [InsuranceRule] InsuranceRule applied: €2000 > €1000 → Insurance required
+2026-06-26 11:27:14 INFO [WeightRule] WeightRule applied: 100kg → Heavy
+2026-06-26 11:27:14 INFO [InsuranceRule] InsuranceRule applied: €500 <= €1000 → No insurance
+2026-06-26 11:27:14 INFO [WeightRule] WeightRule applied: 11kg → Heavy
+2026-06-26 11:27:14 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:27:14 INFO [WeightRule] WeightRule applied: 3kg → Regular
+2026-06-26 11:27:14 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-26 11:27:14 INFO [WeightRule] WeightRule applied: 10kg → Regular
+2026-06-26 11:27:14 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-26 11:27:14 INFO [WeightRule] WeightRule applied: 10kg → Regular
+2026-06-26 11:27:14 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:27:14 INFO [WeightRule] WeightRule applied: 0.7kg → Mail
+2026-06-26 11:27:14 INFO [InsuranceRule] InsuranceRule applied: €1100 > €1000 → Insurance required
+2026-06-26 11:27:14 INFO [WeightRule] WeightRule applied: 0.9kg → Mail
+2026-06-26 11:27:14 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:27:14 INFO [WeightRule] WeightRule applied: 4.5kg → Regular
+2026-06-26 11:27:14 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-26 11:27:14 INFO [WeightRule] WeightRule applied: 120kg → Heavy
+2026-06-26 11:27:14 INFO [InsuranceRule] InsuranceRule applied: €2000 > €1000 → Insurance required
+2026-06-26 11:27:14 INFO [WeightRule] WeightRule applied: 130kg → Heavy
+2026-06-26 11:27:14 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:27:14 INFO [WeightRule] WeightRule applied: 0.3kg → Mail
+2026-06-26 11:27:14 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:27:14 INFO [WeightRule] WeightRule applied: 1kg → Mail
+2026-06-26 11:27:14 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-06-26 11:27:14 INFO [WeightRule] WeightRule applied: 15kg → Heavy
+2026-06-26 11:27:14 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-06-26 11:27:14 INFO [WeightRule] WeightRule applied: 15kg → Heavy
+2026-06-26 11:27:14 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:27:14 INFO [WeightRule] WeightRule applied: 0.4kg → Mail
+2026-06-26 11:27:26 INFO [RoutingService] Parcel received: id=1b5fcf8c-91bc-4f77-81f6-00181d051769 weight=12kg value=€10000 country=india
+2026-06-26 11:27:26 INFO [InsuranceRule] InsuranceRule applied: €10000 > €1000 → Insurance required
+2026-06-26 11:27:26 INFO [WeightRule] WeightRule applied: 12kg → Heavy
+2026-06-26 11:27:26 INFO [Monitor] Batch size=1 below minimum=5 — skipping anomaly check
+2026-06-26 11:27:26 INFO [ParcelRoute] Parcel 1b5fcf8c-91bc-4f77-81f6-00181d051769 routed to: Heavy | insurance=true | decisionId=1b5fcf8c-91bc-4f77-81f6-00181d051769
+2026-06-26 11:27:35 INFO [RoutingService] Parcel received: id=63e031c6-cfa8-4952-9aa1-441967aad5a4 weight=12kg value=€100 country=india
+2026-06-26 11:27:35 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-06-26 11:27:35 INFO [WeightRule] WeightRule applied: 12kg → Heavy
+2026-06-26 11:27:35 INFO [Monitor] Batch size=1 below minimum=5 — skipping anomaly check
+2026-06-26 11:27:35 INFO [ParcelRoute] Parcel 63e031c6-cfa8-4952-9aa1-441967aad5a4 routed to: Heavy | insurance=false | decisionId=63e031c6-cfa8-4952-9aa1-441967aad5a4
+2026-06-26 11:27:47 INFO [UploadRoute] XML upload received: filename=test_full.xml size=3253 bytes parcels=unknown
+2026-06-26 11:27:47 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:27:47 INFO [WeightRule] WeightRule applied: 0.02kg → Mail
+2026-06-26 11:27:47 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:27:47 INFO [WeightRule] WeightRule applied: 2kg → Regular
+2026-06-26 11:27:47 INFO [InsuranceRule] InsuranceRule applied: €500 <= €1000 → No insurance
+2026-06-26 11:27:47 INFO [WeightRule] WeightRule applied: 11kg → Heavy
+2026-06-26 11:27:47 INFO [InsuranceRule] InsuranceRule applied: €2000 > €1000 → Insurance required
+2026-06-26 11:27:47 INFO [WeightRule] WeightRule applied: 100kg → Heavy
+2026-06-26 11:27:47 INFO [InsuranceRule] InsuranceRule applied: €1000 <= €1000 → No insurance
+2026-06-26 11:27:47 INFO [WeightRule] WeightRule applied: 1000kg → Heavy
+2026-06-26 11:27:47 INFO [InsuranceRule] InsuranceRule applied: €1001 > €1000 → Insurance required
+2026-06-26 11:27:47 INFO [WeightRule] WeightRule applied: 1000kg → Heavy
+2026-06-26 11:27:47 INFO [InsuranceRule] InsuranceRule applied: €500 <= €1000 → No insurance
+2026-06-26 11:27:47 WARN [WeightRule] Overweight fallback triggered: id=undefined weight=18999kg → routed to Heavy (last configured bucket)
+2026-06-26 11:27:47 INFO [UploadRoute] XML upload received: filename=test_full.xml size=3253 bytes parcels=7
+2026-06-26 11:27:47 INFO [UploadRoute] Batch routing complete: 7 parcels | Mail=1 Regular=1 Heavy=5
+2026-06-26 11:27:49 INFO [RoutingService] Parcel received: id=b0da06ca-3aad-4c9b-96c3-1feca9d1188f weight=12kg value=€100 country=india
+2026-06-26 11:27:49 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-06-26 11:27:49 INFO [WeightRule] WeightRule applied: 12kg → Heavy
+2026-06-26 11:27:49 INFO [Monitor] Batch size=1 below minimum=5 — skipping anomaly check
+2026-06-26 11:27:49 INFO [ParcelRoute] Parcel b0da06ca-3aad-4c9b-96c3-1feca9d1188f routed to: Heavy | insurance=false | decisionId=b0da06ca-3aad-4c9b-96c3-1feca9d1188f
+2026-06-26 11:28:48 INFO [ContainerRoute] Container route: fetching default XML from C:\Users\RIYA\Downloads\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-26 11:28:48 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:28:48 INFO [WeightRule] WeightRule applied: 0.02kg → Mail
+2026-06-26 11:28:48 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:28:48 INFO [WeightRule] WeightRule applied: 2kg → Regular
+2026-06-26 11:28:48 INFO [InsuranceRule] InsuranceRule applied: €2000 > €1000 → Insurance required
+2026-06-26 11:28:48 INFO [WeightRule] WeightRule applied: 100kg → Heavy
+2026-06-26 11:28:48 INFO [InsuranceRule] InsuranceRule applied: €500 <= €1000 → No insurance
+2026-06-26 11:28:48 INFO [WeightRule] WeightRule applied: 11kg → Heavy
+2026-06-26 11:28:48 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:28:48 INFO [WeightRule] WeightRule applied: 3kg → Regular
+2026-06-26 11:28:48 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-26 11:28:48 INFO [WeightRule] WeightRule applied: 10kg → Regular
+2026-06-26 11:28:48 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-26 11:28:48 INFO [WeightRule] WeightRule applied: 10kg → Regular
+2026-06-26 11:28:48 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:28:48 INFO [WeightRule] WeightRule applied: 0.7kg → Mail
+2026-06-26 11:28:48 INFO [InsuranceRule] InsuranceRule applied: €1100 > €1000 → Insurance required
+2026-06-26 11:28:48 INFO [WeightRule] WeightRule applied: 0.9kg → Mail
+2026-06-26 11:28:48 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:28:48 INFO [WeightRule] WeightRule applied: 4.5kg → Regular
+2026-06-26 11:28:48 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-26 11:28:48 INFO [WeightRule] WeightRule applied: 120kg → Heavy
+2026-06-26 11:28:48 INFO [InsuranceRule] InsuranceRule applied: €2000 > €1000 → Insurance required
+2026-06-26 11:28:48 INFO [WeightRule] WeightRule applied: 130kg → Heavy
+2026-06-26 11:28:48 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:28:48 INFO [WeightRule] WeightRule applied: 0.3kg → Mail
+2026-06-26 11:28:48 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:28:48 INFO [WeightRule] WeightRule applied: 1kg → Mail
+2026-06-26 11:28:48 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-06-26 11:28:48 INFO [WeightRule] WeightRule applied: 15kg → Heavy
+2026-06-26 11:28:48 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-06-26 11:28:48 INFO [WeightRule] WeightRule applied: 15kg → Heavy
+2026-06-26 11:28:48 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-26 11:28:48 INFO [WeightRule] WeightRule applied: 0.4kg → Mail
+2026-06-30 10:53:14 INFO [Server] Server started on port 8000
+2026-06-30 10:54:40 INFO [ContainerRoute] Container route: fetching default XML from C:\Users\RIYA\Downloads\parcel-routing-project (1)\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-30 10:54:40 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 10:54:40 INFO [WeightRule] WeightRule applied: 0.02kg → Mail
+2026-06-30 10:54:41 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 10:54:41 INFO [WeightRule] WeightRule applied: 2kg → Regular
+2026-06-30 10:54:41 INFO [InsuranceRule] InsuranceRule applied: €2000 > €1000 → Insurance required
+2026-06-30 10:54:41 INFO [WeightRule] WeightRule applied: 100kg → Heavy
+2026-06-30 10:54:41 INFO [InsuranceRule] InsuranceRule applied: €500 <= €1000 → No insurance
+2026-06-30 10:54:41 INFO [WeightRule] WeightRule applied: 11kg → Heavy
+2026-06-30 10:54:41 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 10:54:41 INFO [WeightRule] WeightRule applied: 3kg → Regular
+2026-06-30 10:54:41 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-30 10:54:41 INFO [WeightRule] WeightRule applied: 10kg → Regular
+2026-06-30 10:54:41 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-30 10:54:41 INFO [WeightRule] WeightRule applied: 10kg → Regular
+2026-06-30 10:54:41 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 10:54:41 INFO [WeightRule] WeightRule applied: 0.7kg → Mail
+2026-06-30 10:54:41 INFO [InsuranceRule] InsuranceRule applied: €1100 > €1000 → Insurance required
+2026-06-30 10:54:41 INFO [WeightRule] WeightRule applied: 0.9kg → Mail
+2026-06-30 10:54:41 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 10:54:41 INFO [WeightRule] WeightRule applied: 4.5kg → Regular
+2026-06-30 10:54:41 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-30 10:54:41 INFO [WeightRule] WeightRule applied: 120kg → Heavy
+2026-06-30 10:54:41 INFO [InsuranceRule] InsuranceRule applied: €2000 > €1000 → Insurance required
+2026-06-30 10:54:41 INFO [WeightRule] WeightRule applied: 130kg → Heavy
+2026-06-30 10:54:41 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 10:54:41 INFO [WeightRule] WeightRule applied: 0.3kg → Mail
+2026-06-30 10:54:41 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 10:54:41 INFO [WeightRule] WeightRule applied: 1kg → Mail
+2026-06-30 10:54:41 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-06-30 10:54:41 INFO [WeightRule] WeightRule applied: 15kg → Heavy
+2026-06-30 10:54:41 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-06-30 10:54:41 INFO [WeightRule] WeightRule applied: 15kg → Heavy
+2026-06-30 10:54:41 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 10:54:41 INFO [WeightRule] WeightRule applied: 0.4kg → Mail
+2026-06-30 10:54:52 INFO [RoutingService] Parcel received: id=9c5a446c-db0e-4cd8-b608-bbb9878f924a weight=234kg value=€10001 country=india
+2026-06-30 10:54:52 INFO [InsuranceRule] InsuranceRule applied: €10001 > €1000 → Insurance required
+2026-06-30 10:54:52 INFO [WeightRule] WeightRule applied: 234kg → Heavy
+2026-06-30 10:54:52 INFO [Monitor] Batch size=1 below minimum=5 — skipping anomaly check
+2026-06-30 10:54:52 INFO [ParcelRoute] Parcel 9c5a446c-db0e-4cd8-b608-bbb9878f924a routed to: Heavy | insurance=true | decisionId=9c5a446c-db0e-4cd8-b608-bbb9878f924a
+2026-06-30 10:55:01 INFO [RoutingService] Parcel received: id=bff6a48d-e97e-4e27-add1-5900851bf159 weight=234kg value=€100 country=india
+2026-06-30 10:55:01 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-06-30 10:55:01 INFO [WeightRule] WeightRule applied: 234kg → Heavy
+2026-06-30 10:55:01 INFO [Monitor] Batch size=1 below minimum=5 — skipping anomaly check
+2026-06-30 10:55:01 INFO [ParcelRoute] Parcel bff6a48d-e97e-4e27-add1-5900851bf159 routed to: Heavy | insurance=false | decisionId=bff6a48d-e97e-4e27-add1-5900851bf159
+2026-06-30 10:55:07 INFO [RoutingService] Parcel received: id=f3ecf948-3687-43e1-8ad2-d4f80953c08d weight=0.1kg value=€100 country=india
+2026-06-30 10:55:07 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-06-30 10:55:07 INFO [WeightRule] WeightRule applied: 0.1kg → Mail
+2026-06-30 10:55:07 INFO [Monitor] Batch size=1 below minimum=5 — skipping anomaly check
+2026-06-30 10:55:07 INFO [ParcelRoute] Parcel f3ecf948-3687-43e1-8ad2-d4f80953c08d routed to: Mail | insurance=false | decisionId=f3ecf948-3687-43e1-8ad2-d4f80953c08d
+2026-06-30 10:55:15 INFO [UploadRoute] XML upload received: filename=Container_Test_Changed_Values.xml size=3839 bytes parcels=unknown
+2026-06-30 10:55:15 INFO [InsuranceRule] InsuranceRule applied: €250 <= €1000 → No insurance
+2026-06-30 10:55:15 INFO [WeightRule] WeightRule applied: 0.75kg → Mail
+2026-06-30 10:55:15 INFO [InsuranceRule] InsuranceRule applied: €850 <= €1000 → No insurance
+2026-06-30 10:55:15 INFO [WeightRule] WeightRule applied: 4.5kg → Regular
+2026-06-30 10:55:15 INFO [InsuranceRule] InsuranceRule applied: €999 <= €1000 → No insurance
+2026-06-30 10:55:15 INFO [WeightRule] WeightRule applied: 18kg → Heavy
+2026-06-30 10:55:15 INFO [InsuranceRule] InsuranceRule applied: €3500 > €1000 → Insurance required
+2026-06-30 10:55:15 INFO [WeightRule] WeightRule applied: 35kg → Heavy
+2026-06-30 10:55:15 INFO [InsuranceRule] InsuranceRule applied: €1000 <= €1000 → No insurance
+2026-06-30 10:55:15 INFO [WeightRule] WeightRule applied: 15kg → Heavy
+2026-06-30 10:55:15 INFO [InsuranceRule] InsuranceRule applied: €1001 > €1000 → Insurance required
+2026-06-30 10:55:15 INFO [WeightRule] WeightRule applied: 15kg → Heavy
+2026-06-30 10:55:15 INFO [InsuranceRule] InsuranceRule applied: €7500 > €1000 → Insurance required
+2026-06-30 10:55:15 INFO [WeightRule] WeightRule applied: 120kg → Heavy
+2026-06-30 10:55:15 INFO [UploadRoute] XML upload received: filename=Container_Test_Changed_Values.xml size=3839 bytes parcels=7
+2026-06-30 10:55:15 INFO [UploadRoute] Batch routing complete: 7 parcels | Mail=1 Regular=1 Heavy=5
+2026-06-30 10:55:46 INFO [RoutingService] Parcel received: id=1361858d-261d-4292-a77d-175c1523139d weight=0.1kg value=€100 country=india
+2026-06-30 10:55:46 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-06-30 10:55:46 INFO [WeightRule] WeightRule applied: 0.1kg → Mail
+2026-06-30 10:55:46 INFO [Monitor] Batch size=1 below minimum=5 — skipping anomaly check
+2026-06-30 10:55:46 INFO [ParcelRoute] Parcel 1361858d-261d-4292-a77d-175c1523139d routed to: Mail | insurance=false | decisionId=1361858d-261d-4292-a77d-175c1523139d
+2026-06-30 11:08:32 INFO [ContainerRoute] Container route: fetching default XML from C:\Users\RIYA\Downloads\parcel-routing-project (1)\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-30 11:08:34 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 11:08:34 INFO [WeightRule] WeightRule applied: 0.02kg → Mail
+2026-06-30 11:08:35 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 11:08:35 INFO [WeightRule] WeightRule applied: 2kg → Regular
+2026-06-30 11:08:35 INFO [InsuranceRule] InsuranceRule applied: €2000 > €1000 → Insurance required
+2026-06-30 11:08:35 INFO [WeightRule] WeightRule applied: 100kg → Heavy
+2026-06-30 11:08:35 INFO [InsuranceRule] InsuranceRule applied: €500 <= €1000 → No insurance
+2026-06-30 11:08:35 INFO [WeightRule] WeightRule applied: 11kg → Heavy
+2026-06-30 11:08:35 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 11:08:35 INFO [WeightRule] WeightRule applied: 3kg → Regular
+2026-06-30 11:08:35 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-30 11:08:35 INFO [WeightRule] WeightRule applied: 10kg → Regular
+2026-06-30 11:08:35 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-30 11:08:35 INFO [WeightRule] WeightRule applied: 10kg → Regular
+2026-06-30 11:08:35 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 11:08:35 INFO [WeightRule] WeightRule applied: 0.7kg → Mail
+2026-06-30 11:08:35 INFO [InsuranceRule] InsuranceRule applied: €1100 > €1000 → Insurance required
+2026-06-30 11:08:35 INFO [WeightRule] WeightRule applied: 0.9kg → Mail
+2026-06-30 11:08:35 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 11:08:35 INFO [WeightRule] WeightRule applied: 4.5kg → Regular
+2026-06-30 11:08:35 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-30 11:08:35 INFO [WeightRule] WeightRule applied: 120kg → Heavy
+2026-06-30 11:08:35 INFO [InsuranceRule] InsuranceRule applied: €2000 > €1000 → Insurance required
+2026-06-30 11:08:35 INFO [WeightRule] WeightRule applied: 130kg → Heavy
+2026-06-30 11:08:35 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 11:08:35 INFO [WeightRule] WeightRule applied: 0.3kg → Mail
+2026-06-30 11:08:35 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 11:08:35 INFO [WeightRule] WeightRule applied: 1kg → Mail
+2026-06-30 11:08:35 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-06-30 11:08:35 INFO [WeightRule] WeightRule applied: 15kg → Heavy
+2026-06-30 11:08:35 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-06-30 11:08:35 INFO [WeightRule] WeightRule applied: 15kg → Heavy
+2026-06-30 11:08:35 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 11:08:35 INFO [WeightRule] WeightRule applied: 0.4kg → Mail
+2026-06-30 11:08:49 INFO [RoutingService] Parcel received: id=2d3c24e3-70d7-44fd-9610-4f7448f49f2b weight=123kg value=€0.1 country=india
+2026-06-30 11:08:49 INFO [InsuranceRule] InsuranceRule applied: €0.1 <= €1000 → No insurance
+2026-06-30 11:08:49 INFO [WeightRule] WeightRule applied: 123kg → Heavy
+2026-06-30 11:08:50 INFO [Monitor] Batch size=1 below minimum=5 — skipping anomaly check
+2026-06-30 11:08:50 INFO [ParcelRoute] Parcel 2d3c24e3-70d7-44fd-9610-4f7448f49f2b routed to: Heavy | insurance=false | decisionId=2d3c24e3-70d7-44fd-9610-4f7448f49f2b
+2026-06-30 11:14:16 INFO [RoutingService] Parcel received: id=885d1939-a2dd-4584-9c3c-9be08e7b2e4d weight=123kg value=€0.1 country=india
+2026-06-30 11:14:16 INFO [InsuranceRule] InsuranceRule applied: €0.1 <= €1000 → No insurance
+2026-06-30 11:14:16 INFO [WeightRule] WeightRule applied: 123kg → Heavy
+2026-06-30 11:14:16 INFO [Monitor] Batch size=1 below minimum=5 — skipping anomaly check
+2026-06-30 11:14:16 INFO [ParcelRoute] Parcel 885d1939-a2dd-4584-9c3c-9be08e7b2e4d routed to: Heavy | insurance=false | decisionId=885d1939-a2dd-4584-9c3c-9be08e7b2e4d
+2026-06-30 11:14:17 INFO [ContainerRoute] Container route: fetching default XML from C:\Users\RIYA\Downloads\parcel-routing-project (1)\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-30 11:14:17 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 11:14:17 INFO [WeightRule] WeightRule applied: 0.02kg → Mail
+2026-06-30 11:14:17 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 11:14:17 INFO [WeightRule] WeightRule applied: 2kg → Regular
+2026-06-30 11:14:17 INFO [InsuranceRule] InsuranceRule applied: €2000 > €1000 → Insurance required
+2026-06-30 11:14:17 INFO [WeightRule] WeightRule applied: 100kg → Heavy
+2026-06-30 11:14:17 INFO [InsuranceRule] InsuranceRule applied: €500 <= €1000 → No insurance
+2026-06-30 11:14:17 INFO [WeightRule] WeightRule applied: 11kg → Heavy
+2026-06-30 11:14:17 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 11:14:17 INFO [WeightRule] WeightRule applied: 3kg → Regular
+2026-06-30 11:14:17 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-30 11:14:17 INFO [WeightRule] WeightRule applied: 10kg → Regular
+2026-06-30 11:14:17 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-30 11:14:17 INFO [WeightRule] WeightRule applied: 10kg → Regular
+2026-06-30 11:14:17 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 11:14:17 INFO [WeightRule] WeightRule applied: 0.7kg → Mail
+2026-06-30 11:14:17 INFO [InsuranceRule] InsuranceRule applied: €1100 > €1000 → Insurance required
+2026-06-30 11:14:17 INFO [WeightRule] WeightRule applied: 0.9kg → Mail
+2026-06-30 11:14:17 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 11:14:17 INFO [WeightRule] WeightRule applied: 4.5kg → Regular
+2026-06-30 11:14:17 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-30 11:14:17 INFO [WeightRule] WeightRule applied: 120kg → Heavy
+2026-06-30 11:14:17 INFO [InsuranceRule] InsuranceRule applied: €2000 > €1000 → Insurance required
+2026-06-30 11:14:17 INFO [WeightRule] WeightRule applied: 130kg → Heavy
+2026-06-30 11:14:17 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 11:14:17 INFO [WeightRule] WeightRule applied: 0.3kg → Mail
+2026-06-30 11:14:17 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 11:14:17 INFO [WeightRule] WeightRule applied: 1kg → Mail
+2026-06-30 11:14:17 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-06-30 11:14:17 INFO [WeightRule] WeightRule applied: 15kg → Heavy
+2026-06-30 11:14:17 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-06-30 11:14:17 INFO [WeightRule] WeightRule applied: 15kg → Heavy
+2026-06-30 11:14:17 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 11:14:17 INFO [WeightRule] WeightRule applied: 0.4kg → Mail
+2026-06-30 11:14:29 INFO [RoutingService] Parcel received: id=200175f5-e4a9-4b36-9349-dc04930213cd weight=123kg value=€100 country=india
+2026-06-30 11:14:29 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-06-30 11:14:29 INFO [WeightRule] WeightRule applied: 123kg → Heavy
+2026-06-30 11:14:29 INFO [Monitor] Batch size=1 below minimum=5 — skipping anomaly check
+2026-06-30 11:14:29 INFO [ParcelRoute] Parcel 200175f5-e4a9-4b36-9349-dc04930213cd routed to: Heavy | insurance=false | decisionId=200175f5-e4a9-4b36-9349-dc04930213cd
+2026-06-30 11:14:36 INFO [RoutingService] Parcel received: id=f137a228-fb97-4aa0-9611-d08c90ae1d49 weight=123kg value=€1000 country=india
+2026-06-30 11:14:36 INFO [InsuranceRule] InsuranceRule applied: €1000 <= €1000 → No insurance
+2026-06-30 11:14:36 INFO [WeightRule] WeightRule applied: 123kg → Heavy
+2026-06-30 11:14:36 INFO [Monitor] Batch size=1 below minimum=5 — skipping anomaly check
+2026-06-30 11:14:36 INFO [ParcelRoute] Parcel f137a228-fb97-4aa0-9611-d08c90ae1d49 routed to: Heavy | insurance=false | decisionId=f137a228-fb97-4aa0-9611-d08c90ae1d49
+2026-06-30 11:14:40 INFO [RoutingService] Parcel received: id=4f214abb-c970-42e2-9d20-a88e2c4a1499 weight=123kg value=€1001 country=india
+2026-06-30 11:14:40 INFO [InsuranceRule] InsuranceRule applied: €1001 > €1000 → Insurance required
+2026-06-30 11:14:40 INFO [WeightRule] WeightRule applied: 123kg → Heavy
+2026-06-30 11:14:40 INFO [Monitor] Batch size=1 below minimum=5 — skipping anomaly check
+2026-06-30 11:14:40 INFO [ParcelRoute] Parcel 4f214abb-c970-42e2-9d20-a88e2c4a1499 routed to: Heavy | insurance=true | decisionId=4f214abb-c970-42e2-9d20-a88e2c4a1499
+2026-06-30 11:14:47 INFO [RoutingService] Parcel received: id=1127341c-16dd-4829-ad63-526737e9b468 weight=123kg value=€1001 country=india
+2026-06-30 11:14:47 INFO [InsuranceRule] InsuranceRule applied: €1001 > €1000 → Insurance required
+2026-06-30 11:14:47 INFO [WeightRule] WeightRule applied: 123kg → Heavy
+2026-06-30 11:14:47 INFO [Monitor] Batch size=1 below minimum=5 — skipping anomaly check
+2026-06-30 11:14:47 INFO [ParcelRoute] Parcel 1127341c-16dd-4829-ad63-526737e9b468 routed to: Heavy | insurance=true | decisionId=1127341c-16dd-4829-ad63-526737e9b468
+2026-06-30 11:15:06 INFO [UploadRoute] XML upload received: filename=test_full.xml size=3253 bytes parcels=unknown
+2026-06-30 11:15:06 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 11:15:06 INFO [WeightRule] WeightRule applied: 0.02kg → Mail
+2026-06-30 11:15:06 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 11:15:06 INFO [WeightRule] WeightRule applied: 2kg → Regular
+2026-06-30 11:15:06 INFO [InsuranceRule] InsuranceRule applied: €500 <= €1000 → No insurance
+2026-06-30 11:15:06 INFO [WeightRule] WeightRule applied: 11kg → Heavy
+2026-06-30 11:15:06 INFO [InsuranceRule] InsuranceRule applied: €2000 > €1000 → Insurance required
+2026-06-30 11:15:06 INFO [WeightRule] WeightRule applied: 100kg → Heavy
+2026-06-30 11:15:06 INFO [InsuranceRule] InsuranceRule applied: €1000 <= €1000 → No insurance
+2026-06-30 11:15:06 INFO [WeightRule] WeightRule applied: 1000kg → Heavy
+2026-06-30 11:15:06 INFO [InsuranceRule] InsuranceRule applied: €1001 > €1000 → Insurance required
+2026-06-30 11:15:06 INFO [WeightRule] WeightRule applied: 1000kg → Heavy
+2026-06-30 11:15:06 INFO [InsuranceRule] InsuranceRule applied: €500 <= €1000 → No insurance
+2026-06-30 11:15:06 WARN [WeightRule] Overweight fallback triggered: id=undefined weight=18999kg → routed to Heavy (last configured bucket)
+2026-06-30 11:15:06 INFO [UploadRoute] XML upload received: filename=test_full.xml size=3253 bytes parcels=7
+2026-06-30 11:15:06 INFO [UploadRoute] Batch routing complete: 7 parcels | Mail=1 Regular=1 Heavy=5
+2026-06-30 11:15:17 INFO [RoutingService] Parcel received: id=51bd174c-6f09-4b28-b620-ba0e613099be weight=123kg value=€1001 country=india
+2026-06-30 11:15:17 INFO [InsuranceRule] InsuranceRule applied: €1001 > €1000 → Insurance required
+2026-06-30 11:15:17 INFO [WeightRule] WeightRule applied: 123kg → Heavy
+2026-06-30 11:15:17 INFO [Monitor] Batch size=1 below minimum=5 — skipping anomaly check
+2026-06-30 11:15:17 INFO [ParcelRoute] Parcel 51bd174c-6f09-4b28-b620-ba0e613099be routed to: Heavy | insurance=true | decisionId=51bd174c-6f09-4b28-b620-ba0e613099be
+2026-06-30 12:06:50 INFO [ContainerRoute] Container route: fetching default XML from C:\Users\RIYA\Downloads\parcel-routing-project (1)\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-30 12:06:50 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 12:06:50 INFO [WeightRule] WeightRule applied: 0.02kg → Mail
+2026-06-30 12:06:50 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 12:06:50 INFO [WeightRule] WeightRule applied: 2kg → Regular
+2026-06-30 12:06:50 INFO [InsuranceRule] InsuranceRule applied: €2000 > €1000 → Insurance required
+2026-06-30 12:06:50 INFO [WeightRule] WeightRule applied: 100kg → Heavy
+2026-06-30 12:06:50 INFO [InsuranceRule] InsuranceRule applied: €500 <= €1000 → No insurance
+2026-06-30 12:06:50 INFO [WeightRule] WeightRule applied: 11kg → Heavy
+2026-06-30 12:06:50 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 12:06:50 INFO [WeightRule] WeightRule applied: 3kg → Regular
+2026-06-30 12:06:50 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-30 12:06:50 INFO [WeightRule] WeightRule applied: 10kg → Regular
+2026-06-30 12:06:50 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-30 12:06:50 INFO [WeightRule] WeightRule applied: 10kg → Regular
+2026-06-30 12:06:50 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 12:06:50 INFO [WeightRule] WeightRule applied: 0.7kg → Mail
+2026-06-30 12:06:50 INFO [InsuranceRule] InsuranceRule applied: €1100 > €1000 → Insurance required
+2026-06-30 12:06:50 INFO [WeightRule] WeightRule applied: 0.9kg → Mail
+2026-06-30 12:06:50 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 12:06:50 INFO [WeightRule] WeightRule applied: 4.5kg → Regular
+2026-06-30 12:06:50 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-30 12:06:50 INFO [WeightRule] WeightRule applied: 120kg → Heavy
+2026-06-30 12:06:50 INFO [InsuranceRule] InsuranceRule applied: €2000 > €1000 → Insurance required
+2026-06-30 12:06:50 INFO [WeightRule] WeightRule applied: 130kg → Heavy
+2026-06-30 12:06:51 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 12:06:51 INFO [WeightRule] WeightRule applied: 0.3kg → Mail
+2026-06-30 12:06:51 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 12:06:51 INFO [WeightRule] WeightRule applied: 1kg → Mail
+2026-06-30 12:06:51 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-06-30 12:06:51 INFO [WeightRule] WeightRule applied: 15kg → Heavy
+2026-06-30 12:06:51 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-06-30 12:06:51 INFO [WeightRule] WeightRule applied: 15kg → Heavy
+2026-06-30 12:06:51 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 12:06:51 INFO [WeightRule] WeightRule applied: 0.4kg → Mail
+2026-06-30 13:54:26 INFO [ContainerRoute] Container route: fetching default XML from C:\Users\RIYA\Downloads\parcel-routing-project (1)\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-06-30 13:54:26 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 13:54:26 INFO [WeightRule] WeightRule applied: 0.02kg → Mail
+2026-06-30 13:54:26 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 13:54:26 INFO [WeightRule] WeightRule applied: 2kg → Regular
+2026-06-30 13:54:26 INFO [InsuranceRule] InsuranceRule applied: €2000 > €1000 → Insurance required
+2026-06-30 13:54:26 INFO [WeightRule] WeightRule applied: 100kg → Heavy
+2026-06-30 13:54:26 INFO [InsuranceRule] InsuranceRule applied: €500 <= €1000 → No insurance
+2026-06-30 13:54:26 INFO [WeightRule] WeightRule applied: 11kg → Heavy
+2026-06-30 13:54:26 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 13:54:26 INFO [WeightRule] WeightRule applied: 3kg → Regular
+2026-06-30 13:54:26 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-30 13:54:26 INFO [WeightRule] WeightRule applied: 10kg → Regular
+2026-06-30 13:54:26 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-30 13:54:26 INFO [WeightRule] WeightRule applied: 10kg → Regular
+2026-06-30 13:54:26 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 13:54:26 INFO [WeightRule] WeightRule applied: 0.7kg → Mail
+2026-06-30 13:54:26 INFO [InsuranceRule] InsuranceRule applied: €1100 > €1000 → Insurance required
+2026-06-30 13:54:26 INFO [WeightRule] WeightRule applied: 0.9kg → Mail
+2026-06-30 13:54:26 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 13:54:26 INFO [WeightRule] WeightRule applied: 4.5kg → Regular
+2026-06-30 13:54:26 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-06-30 13:54:26 INFO [WeightRule] WeightRule applied: 120kg → Heavy
+2026-06-30 13:54:26 INFO [InsuranceRule] InsuranceRule applied: €2000 > €1000 → Insurance required
+2026-06-30 13:54:26 INFO [WeightRule] WeightRule applied: 130kg → Heavy
+2026-06-30 13:54:26 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 13:54:26 INFO [WeightRule] WeightRule applied: 0.3kg → Mail
+2026-06-30 13:54:26 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 13:54:26 INFO [WeightRule] WeightRule applied: 1kg → Mail
+2026-06-30 13:54:26 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-06-30 13:54:26 INFO [WeightRule] WeightRule applied: 15kg → Heavy
+2026-06-30 13:54:26 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-06-30 13:54:26 INFO [WeightRule] WeightRule applied: 15kg → Heavy
+2026-06-30 13:54:26 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-06-30 13:54:26 INFO [WeightRule] WeightRule applied: 0.4kg → Mail
+2026-06-30 15:54:48 INFO [RoutingService] Parcel received: id=5d309d12-0b7f-4b48-b853-a4912dfa671b weight=234kg value=€4500 country=india
+2026-06-30 15:54:48 INFO [InsuranceRule] InsuranceRule applied: €4500 > €1000 → Insurance required
+2026-06-30 15:54:48 INFO [WeightRule] WeightRule applied: 234kg → Heavy
+2026-06-30 15:54:48 INFO [Monitor] Batch size=1 below minimum=5 — skipping anomaly check
+2026-06-30 15:54:48 INFO [ParcelRoute] Parcel 5d309d12-0b7f-4b48-b853-a4912dfa671b routed to: Heavy | insurance=true | decisionId=5d309d12-0b7f-4b48-b853-a4912dfa671b
+2026-07-01 08:42:04 INFO [RoutingService] Parcel received: id=c00237b4-4da8-435c-be24-711c59501bab weight=234kg value=€4500 country=india
+2026-07-01 08:42:04 INFO [InsuranceRule] InsuranceRule applied: €4500 > €1000 → Insurance required
+2026-07-01 08:42:04 INFO [WeightRule] WeightRule applied: 234kg → Heavy
+2026-07-01 08:42:04 INFO [Monitor] Batch size=1 below minimum=5 — skipping anomaly check
+2026-07-01 08:42:04 INFO [ParcelRoute] Parcel c00237b4-4da8-435c-be24-711c59501bab routed to: Heavy | insurance=true | decisionId=c00237b4-4da8-435c-be24-711c59501bab
+2026-07-01 08:42:06 INFO [RoutingService] Parcel received: id=c350f7cb-a5da-41e1-8593-07c28e73d019 weight=234kg value=€4500 country=india
+2026-07-01 08:42:06 INFO [InsuranceRule] InsuranceRule applied: €4500 > €1000 → Insurance required
+2026-07-01 08:42:06 INFO [WeightRule] WeightRule applied: 234kg → Heavy
+2026-07-01 08:42:06 INFO [Monitor] Batch size=1 below minimum=5 — skipping anomaly check
+2026-07-01 08:42:06 INFO [ParcelRoute] Parcel c350f7cb-a5da-41e1-8593-07c28e73d019 routed to: Heavy | insurance=true | decisionId=c350f7cb-a5da-41e1-8593-07c28e73d019
+2026-07-01 08:42:07 INFO [RoutingService] Parcel received: id=79ef3656-af12-4f81-b6f5-40e6c90726f8 weight=234kg value=€4500 country=india
+2026-07-01 08:42:07 INFO [InsuranceRule] InsuranceRule applied: €4500 > €1000 → Insurance required
+2026-07-01 08:42:07 INFO [WeightRule] WeightRule applied: 234kg → Heavy
+2026-07-01 08:42:07 INFO [Monitor] Batch size=1 below minimum=5 — skipping anomaly check
+2026-07-01 08:42:07 INFO [ParcelRoute] Parcel 79ef3656-af12-4f81-b6f5-40e6c90726f8 routed to: Heavy | insurance=true | decisionId=79ef3656-af12-4f81-b6f5-40e6c90726f8
+2026-07-01 08:42:07 INFO [RoutingService] Parcel received: id=1ef1a9a5-ceaa-42bb-9423-5c141954787d weight=234kg value=€4500 country=india
+2026-07-01 08:42:07 INFO [InsuranceRule] InsuranceRule applied: €4500 > €1000 → Insurance required
+2026-07-01 08:42:07 INFO [WeightRule] WeightRule applied: 234kg → Heavy
+2026-07-01 08:42:07 INFO [Monitor] Batch size=1 below minimum=5 — skipping anomaly check
+2026-07-01 08:42:07 INFO [ParcelRoute] Parcel 1ef1a9a5-ceaa-42bb-9423-5c141954787d routed to: Heavy | insurance=true | decisionId=1ef1a9a5-ceaa-42bb-9423-5c141954787d
+2026-07-01 08:42:07 INFO [RoutingService] Parcel received: id=a4ae0843-0ead-4f55-9561-c3f64d0eb7fa weight=234kg value=€4500 country=india
+2026-07-01 08:42:07 INFO [InsuranceRule] InsuranceRule applied: €4500 > €1000 → Insurance required
+2026-07-01 08:42:07 INFO [WeightRule] WeightRule applied: 234kg → Heavy
+2026-07-01 08:42:07 INFO [Monitor] Batch size=1 below minimum=5 — skipping anomaly check
+2026-07-01 08:42:07 INFO [ParcelRoute] Parcel a4ae0843-0ead-4f55-9561-c3f64d0eb7fa routed to: Heavy | insurance=true | decisionId=a4ae0843-0ead-4f55-9561-c3f64d0eb7fa
+2026-07-01 08:42:08 INFO [RoutingService] Parcel received: id=ab795eb1-49df-462a-94e8-270654dd0471 weight=234kg value=€4500 country=india
+2026-07-01 08:42:08 INFO [InsuranceRule] InsuranceRule applied: €4500 > €1000 → Insurance required
+2026-07-01 08:42:08 INFO [WeightRule] WeightRule applied: 234kg → Heavy
+2026-07-01 08:42:08 INFO [Monitor] Batch size=1 below minimum=5 — skipping anomaly check
+2026-07-01 08:42:08 INFO [ParcelRoute] Parcel ab795eb1-49df-462a-94e8-270654dd0471 routed to: Heavy | insurance=true | decisionId=ab795eb1-49df-462a-94e8-270654dd0471
+2026-07-01 08:42:11 INFO [ContainerRoute] Container route: fetching default XML from C:\Users\RIYA\Downloads\parcel-routing-project (1)\parcel-routing-project\parcel-routing-project\backend\data\Container.xml
+2026-07-01 08:42:11 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-07-01 08:42:11 INFO [WeightRule] WeightRule applied: 0.02kg → Mail
+2026-07-01 08:42:11 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-07-01 08:42:11 INFO [WeightRule] WeightRule applied: 2kg → Regular
+2026-07-01 08:42:11 INFO [InsuranceRule] InsuranceRule applied: €2000 > €1000 → Insurance required
+2026-07-01 08:42:11 INFO [WeightRule] WeightRule applied: 100kg → Heavy
+2026-07-01 08:42:11 INFO [InsuranceRule] InsuranceRule applied: €500 <= €1000 → No insurance
+2026-07-01 08:42:11 INFO [WeightRule] WeightRule applied: 11kg → Heavy
+2026-07-01 08:42:11 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-07-01 08:42:11 INFO [WeightRule] WeightRule applied: 3kg → Regular
+2026-07-01 08:42:11 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-07-01 08:42:11 INFO [WeightRule] WeightRule applied: 10kg → Regular
+2026-07-01 08:42:11 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-07-01 08:42:11 INFO [WeightRule] WeightRule applied: 10kg → Regular
+2026-07-01 08:42:11 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-07-01 08:42:11 INFO [WeightRule] WeightRule applied: 0.7kg → Mail
+2026-07-01 08:42:11 INFO [InsuranceRule] InsuranceRule applied: €1100 > €1000 → Insurance required
+2026-07-01 08:42:11 INFO [WeightRule] WeightRule applied: 0.9kg → Mail
+2026-07-01 08:42:11 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-07-01 08:42:11 INFO [WeightRule] WeightRule applied: 4.5kg → Regular
+2026-07-01 08:42:11 INFO [InsuranceRule] InsuranceRule applied: €1500 > €1000 → Insurance required
+2026-07-01 08:42:11 INFO [WeightRule] WeightRule applied: 120kg → Heavy
+2026-07-01 08:42:11 INFO [InsuranceRule] InsuranceRule applied: €2000 > €1000 → Insurance required
+2026-07-01 08:42:11 INFO [WeightRule] WeightRule applied: 130kg → Heavy
+2026-07-01 08:42:11 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-07-01 08:42:11 INFO [WeightRule] WeightRule applied: 0.3kg → Mail
+2026-07-01 08:42:11 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-07-01 08:42:11 INFO [WeightRule] WeightRule applied: 1kg → Mail
+2026-07-01 08:42:11 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-07-01 08:42:11 INFO [WeightRule] WeightRule applied: 15kg → Heavy
+2026-07-01 08:42:11 INFO [InsuranceRule] InsuranceRule applied: €100 <= €1000 → No insurance
+2026-07-01 08:42:11 INFO [WeightRule] WeightRule applied: 15kg → Heavy
+2026-07-01 08:42:11 INFO [InsuranceRule] InsuranceRule applied: €0 <= €1000 → No insurance
+2026-07-01 08:42:11 INFO [WeightRule] WeightRule applied: 0.4kg → Mail
+2026-07-01 08:42:25 INFO [RoutingService] Parcel received: id=18d77324-3443-449f-b36a-7ebd5f782504 weight=123kg value=€1001 country=india
+2026-07-01 08:42:25 INFO [InsuranceRule] InsuranceRule applied: €1001 > €1000 → Insurance required
+2026-07-01 08:42:25 INFO [WeightRule] WeightRule applied: 123kg → Heavy
+2026-07-01 08:42:25 INFO [Monitor] Batch size=1 below minimum=5 — skipping anomaly check
+2026-07-01 08:42:25 INFO [ParcelRoute] Parcel 18d77324-3443-449f-b36a-7ebd5f782504 routed to: Heavy | insurance=true | decisionId=18d77324-3443-449f-b36a-7ebd5f782504

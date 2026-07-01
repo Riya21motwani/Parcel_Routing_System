@@ -1,0 +1,86 @@
+<?xml version="1.0"?>
+<Container>
+  <Id>TEST123</Id>
+  <ShippingDate>2026-06-24T00:00:00+00:00</ShippingDate>
+  <parcels>
+    <!-- Domestic, light -->
+    <Parcel>
+      <Receipient>
+        <Name>Local Light</Name>
+        <Address>
+          <Street>Main</Street>
+          <HouseNumber>1</HouseNumber>
+          <PostalCode>1000AA</PostalCode>
+          <City>Amsterdam</City>
+          <Country>Netherlands</Country>
+        </Address>
+      </Receipient>
+      <Weight>0.5</Weight>
+      <Value>10</Value>
+    </Parcel>
+
+    <!-- International, very light -->
+    <Parcel>
+      <Receipient>
+        <Name>Intl Light</Name>
+        <Address>
+          <Street>High</Street>
+          <HouseNumber>2</HouseNumber>
+          <PostalCode>2000BB</PostalCode>
+          <City>Berlin</City>
+          <Country>Germany</Country>
+        </Address>
+      </Receipient>
+      <Weight>0.2</Weight>
+      <Value>5</Value>
+    </Parcel>
+
+    <!-- Domestic boundary 1kg -->
+    <Parcel>
+      <Receipient>
+        <Name>Boundary One</Name>
+        <Address>
+          <Street>Edge</Street>
+          <HouseNumber>3</HouseNumber>
+          <PostalCode>3000CC</PostalCode>
+          <City>Utrecht</City>
+          <Country>Netherlands</Country>
+        </Address>
+      </Receipient>
+      <Weight>1</Weight>
+      <Value>0</Value>
+    </Parcel>
+
+    <!-- Domestic boundary 10kg -->
+    <Parcel>
+      <Receipient>
+        <Name>Boundary Ten</Name>
+        <Address>
+          <Street>Edge</Street>
+          <HouseNumber>4</HouseNumber>
+          <PostalCode>4000DD</PostalCode>
+          <City>Rotterdam</City>
+          <Country>Netherlands</Country>
+        </Address>
+      </Receipient>
+      <Weight>10</Weight>
+      <Value>0</Value>
+    </Parcel>
+
+    <!-- International high value triggers Insurance + Customs -->
+    <Parcel>
+      <Receipient>
+        <Name>High Value Intl</Name>
+        <Address>
+          <Street>Wealth</Street>
+          <HouseNumber>5</HouseNumber>
+          <PostalCode>5000EE</PostalCode>
+          <City>Paris</City>
+          <Country>France</Country>
+        </Address>
+      </Receipient>
+      <Weight>20</Weight>
+      <Value>2000</Value>
+    </Parcel>
+  </parcels>
+</Container>
